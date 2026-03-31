@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="430.0" y="30" text-anchor="middle" font-size="20" font-family="Arial">Campaign Response by Household Type</text>
+<line x1="70" y1="410" x2="820" y2="410" stroke="#333"/>
+<line x1="70" y1="60" x2="70" y2="410" stroke="#333"/>
+<text x="430.0" y="472" text-anchor="middle" font-size="13" font-family="Arial">Household Type</text>
+<text x="18" y="240.0" text-anchor="middle" font-size="13" font-family="Arial" transform="rotate(-90 18 240.0)">Response Rate (%)</text>
+<rect x="154.4" y="80.0" width="206.3" height="330.0" fill="#4c78a8"/><text x="257.5" y="74.0" text-anchor="middle" font-size="12">26.5</text><rect x="529.4" y="281.7" width="206.3" height="128.3" fill="#4c78a8"/><text x="632.5" y="275.7" text-anchor="middle" font-size="12">10.3</text>
+<text x="257.5" y="450" text-anchor="middle" font-size="12">No Children</text><text x="632.5" y="450" text-anchor="middle" font-size="12">Has Children</text>
+</svg>

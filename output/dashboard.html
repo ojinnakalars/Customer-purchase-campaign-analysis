@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f7f9fc; color: #1f2d3d; }
+    .kpis { display: grid; grid-template-columns: repeat(4, minmax(160px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .card { background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 1px 5px rgba(0,0,0,.08); }
+    .label { color: #637282; font-size: 13px; }
+    .value { font-size: 24px; font-weight: 700; }
+    .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    img { width: 100%; background: #fff; border-radius: 10px; box-shadow: 0 1px 5px rgba(0,0,0,.08); }
+  </style>
+</head>
+<body>
+  <h1>Customer Purchase and Campaign Dashboard</h1>
+  <div class="kpis">
+    <div class="card"><div class="label">Customers</div><div class="value">2,240</div></div>
+    <div class="card"><div class="label">Total Spend</div><div class="value">1,356,988</div></div>
+    <div class="card"><div class="label">Avg Spend</div><div class="value">605.8</div></div>
+    <div class="card"><div class="label">Response Rate</div><div class="value">14.9%</div></div>
+  </div>
+  <div class="charts">
+    <img src="charts/income_vs_spend.svg" alt="Income vs spend"/>
+    <img src="charts/response_by_children.svg" alt="Response by children"/>
+    <img src="charts/purchase_channel_mix.svg" alt="Channel mix"/>
+    <img src="charts/product_spend_share.svg" alt="Product share"/>
+  </div>
+</body>
+</html>
